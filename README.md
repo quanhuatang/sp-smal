@@ -60,7 +60,7 @@ sp-smal/
 │   │   └── run_all.py          #   一键复现 E1–E4
 │   ├── results/                # 全部实验结果（JSON）
 │   ├── figs/                   # 论文图（模板/效率曲线/外推/消融）
-│   └── docs/                   # 研究方案 + 论文全文（中文）
+│   └── docs/                   # 研究方案 + 论文全文（中文 + 英文 CVMJ 投稿版）
 ├── README.md
 └── LICENSE
 ```
